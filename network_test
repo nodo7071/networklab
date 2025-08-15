@@ -1,0 +1,25 @@
+IP Address: 192.168.208.128
+
+Ping to google.com:
+--- google.com ping statistics ---
+4 packets transmitted, 4 received, 0% packet loss, time 3006ms
+rtt min/avg/max/mdev = 46.732/68.920/107.967/24.463 ms
+
+nslookup google.com:
+Server:         127.0.0.53
+Address:        127.0.0.53#53
+
+Non-authoritative answer:
+Name:   google.com
+Address: 142.251.37.238
+Name:   google.com
+Address: 2a00:1450:4006:804::200e
+
+
+
+
+
+
+
+
+
